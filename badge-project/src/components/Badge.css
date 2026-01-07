@@ -1,0 +1,26 @@
+.badge {
+  border: 2px solid #4f46e5;
+  border-radius: 12px;
+  padding: 12px 18px;
+  margin: 10px;
+  display: inline-block;
+  background-color: #eef2ff;
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.badge:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+.badge-label {
+  font-weight: bold;
+  color: #1e1b4b;
+}
+
+.badge-value {
+  color: #312e81;
+}
